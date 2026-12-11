@@ -82,9 +82,11 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Rescale config for preview captions
         if: ${{ inputs.preview }}
-        run: python3 - <<'PY'
+        run: |
+          python3 - <<'PY'
           import json
-          c = json.load(open("config.json")); c["width"], c["height"] = 432, 768
+          c = json.load(open("config.json"))
+          c["width"], c["height"] = 432, 768
           json.dump(c, open("config.json", "w"))
           PY
       - run: ./assemble.sh
