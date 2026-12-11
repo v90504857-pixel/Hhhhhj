@@ -1,0 +1,10 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "samples": 72,
+  "tail_seconds": 0.8,
+  "fade_out_seconds": 0.6,
+  "lead_frames_hold": 0,
+  "cut_lead_seconds": 0.08
+}

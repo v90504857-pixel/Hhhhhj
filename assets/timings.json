@@ -1,0 +1,657 @@
+{
+ "duration": 30.041,
+ "method": "energy-heuristic (12/17 punctuation boundaries anchored to pauses)",
+ "words": [
+  {
+   "w": "In",
+   "sent": 0,
+   "start": 0.09,
+   "end": 0.27,
+   "idx": 0
+  },
+  {
+   "w": "1989,",
+   "sent": 0,
+   "start": 0.27,
+   "end": 1.347,
+   "idx": 1
+  },
+  {
+   "w": "Pepsi",
+   "sent": 0,
+   "start": 1.347,
+   "end": 1.706,
+   "idx": 2
+  },
+  {
+   "w": "owned",
+   "sent": 0,
+   "start": 1.706,
+   "end": 2.065,
+   "idx": 3
+  },
+  {
+   "w": "more",
+   "sent": 0,
+   "start": 2.065,
+   "end": 2.244,
+   "idx": 4
+  },
+  {
+   "w": "submarines",
+   "sent": 0,
+   "start": 2.244,
+   "end": 2.962,
+   "idx": 5
+  },
+  {
+   "w": "than",
+   "sent": 0,
+   "start": 2.962,
+   "end": 3.142,
+   "idx": 6
+  },
+  {
+   "w": "most",
+   "sent": 0,
+   "start": 3.142,
+   "end": 3.321,
+   "idx": 7
+  },
+  {
+   "w": "countries.",
+   "sent": 0,
+   "start": 3.321,
+   "end": 3.68,
+   "idx": 8
+  },
+  {
+   "w": "On",
+   "sent": 1,
+   "start": 3.68,
+   "end": 3.927,
+   "idx": 9
+  },
+  {
+   "w": "paper,",
+   "sent": 1,
+   "start": 3.927,
+   "end": 4.42,
+   "idx": 10
+  },
+  {
+   "w": "anyway.",
+   "sent": 1,
+   "start": 4.42,
+   "end": 4.918,
+   "idx": 11
+  },
+  {
+   "w": "The",
+   "sent": 2,
+   "start": 4.918,
+   "end": 5.083,
+   "idx": 12
+  },
+  {
+   "w": "Soviet",
+   "sent": 2,
+   "start": 5.083,
+   "end": 5.415,
+   "idx": 13
+  },
+  {
+   "w": "Union",
+   "sent": 2,
+   "start": 5.415,
+   "end": 5.747,
+   "idx": 14
+  },
+  {
+   "w": "loved",
+   "sent": 2,
+   "start": 5.747,
+   "end": 6.078,
+   "idx": 15
+  },
+  {
+   "w": "Pepsi,",
+   "sent": 2,
+   "start": 6.078,
+   "end": 6.41,
+   "idx": 16
+  },
+  {
+   "w": "but",
+   "sent": 2,
+   "start": 6.41,
+   "end": 6.63,
+   "idx": 17
+  },
+  {
+   "w": "its",
+   "sent": 2,
+   "start": 6.63,
+   "end": 6.85,
+   "idx": 18
+  },
+  {
+   "w": "money",
+   "sent": 2,
+   "start": 6.85,
+   "end": 7.29,
+   "idx": 19
+  },
+  {
+   "w": "was",
+   "sent": 2,
+   "start": 7.29,
+   "end": 7.51,
+   "idx": 20
+  },
+  {
+   "w": "worthless",
+   "sent": 2,
+   "start": 7.51,
+   "end": 7.95,
+   "idx": 21
+  },
+  {
+   "w": "abroad,",
+   "sent": 2,
+   "start": 7.95,
+   "end": 8.39,
+   "idx": 22
+  },
+  {
+   "w": "so",
+   "sent": 2,
+   "start": 8.39,
+   "end": 8.583,
+   "idx": 23
+  },
+  {
+   "w": "it",
+   "sent": 2,
+   "start": 8.583,
+   "end": 8.775,
+   "idx": 24
+  },
+  {
+   "w": "paid",
+   "sent": 2,
+   "start": 8.775,
+   "end": 8.968,
+   "idx": 25
+  },
+  {
+   "w": "in",
+   "sent": 2,
+   "start": 8.968,
+   "end": 9.161,
+   "idx": 26
+  },
+  {
+   "w": "vodka",
+   "sent": 2,
+   "start": 9.161,
+   "end": 9.546,
+   "idx": 27
+  },
+  {
+   "w": "that",
+   "sent": 2,
+   "start": 9.546,
+   "end": 9.739,
+   "idx": 28
+  },
+  {
+   "w": "Pepsi",
+   "sent": 2,
+   "start": 9.739,
+   "end": 10.124,
+   "idx": 29
+  },
+  {
+   "w": "sold",
+   "sent": 2,
+   "start": 10.124,
+   "end": 10.317,
+   "idx": 30
+  },
+  {
+   "w": "in",
+   "sent": 2,
+   "start": 10.317,
+   "end": 10.509,
+   "idx": 31
+  },
+  {
+   "w": "America.",
+   "sent": 2,
+   "start": 10.509,
+   "end": 11.28,
+   "idx": 32
+  },
+  {
+   "w": "By",
+   "sent": 3,
+   "start": 11.28,
+   "end": 11.473,
+   "idx": 33
+  },
+  {
+   "w": "1989,",
+   "sent": 3,
+   "start": 11.473,
+   "end": 12.629,
+   "idx": 34
+  },
+  {
+   "w": "the",
+   "sent": 3,
+   "start": 12.629,
+   "end": 12.822,
+   "idx": 35
+  },
+  {
+   "w": "vodka",
+   "sent": 3,
+   "start": 12.822,
+   "end": 13.207,
+   "idx": 36
+  },
+  {
+   "w": "wasn't",
+   "sent": 3,
+   "start": 13.207,
+   "end": 13.4,
+   "idx": 37
+  },
+  {
+   "w": "enough.",
+   "sent": 3,
+   "start": 13.4,
+   "end": 13.785,
+   "idx": 38
+  },
+  {
+   "w": "So",
+   "sent": 4,
+   "start": 13.785,
+   "end": 13.932,
+   "idx": 39
+  },
+  {
+   "w": "the",
+   "sent": 4,
+   "start": 13.932,
+   "end": 14.078,
+   "idx": 40
+  },
+  {
+   "w": "Soviets",
+   "sent": 4,
+   "start": 14.078,
+   "end": 14.372,
+   "idx": 41
+  },
+  {
+   "w": "offered",
+   "sent": 4,
+   "start": 14.372,
+   "end": 14.812,
+   "idx": 42
+  },
+  {
+   "w": "something",
+   "sent": 4,
+   "start": 14.812,
+   "end": 15.252,
+   "idx": 43
+  },
+  {
+   "w": "stranger:",
+   "sent": 4,
+   "start": 15.252,
+   "end": 15.545,
+   "idx": 44
+  },
+  {
+   "w": "17",
+   "sent": 4,
+   "start": 15.545,
+   "end": 16.263,
+   "idx": 45
+  },
+  {
+   "w": "old",
+   "sent": 4,
+   "start": 16.263,
+   "end": 16.442,
+   "idx": 46
+  },
+  {
+   "w": "submarines,",
+   "sent": 4,
+   "start": 16.442,
+   "end": 17.16,
+   "idx": 47
+  },
+  {
+   "w": "a",
+   "sent": 4,
+   "start": 17.16,
+   "end": 17.405,
+   "idx": 48
+  },
+  {
+   "w": "cruiser,",
+   "sent": 4,
+   "start": 17.405,
+   "end": 17.895,
+   "idx": 49
+  },
+  {
+   "w": "a",
+   "sent": 4,
+   "start": 17.895,
+   "end": 18.082,
+   "idx": 50
+  },
+  {
+   "w": "frigate",
+   "sent": 4,
+   "start": 18.082,
+   "end": 18.457,
+   "idx": 51
+  },
+  {
+   "w": "and",
+   "sent": 4,
+   "start": 18.457,
+   "end": 18.645,
+   "idx": 52
+  },
+  {
+   "w": "a",
+   "sent": 4,
+   "start": 18.645,
+   "end": 18.832,
+   "idx": 53
+  },
+  {
+   "w": "destroyer.",
+   "sent": 4,
+   "start": 18.832,
+   "end": 19.207,
+   "idx": 54
+  },
+  {
+   "w": "That",
+   "sent": 5,
+   "start": 19.207,
+   "end": 19.394,
+   "idx": 55
+  },
+  {
+   "w": "would",
+   "sent": 5,
+   "start": 19.394,
+   "end": 19.581,
+   "idx": 56
+  },
+  {
+   "w": "have",
+   "sent": 5,
+   "start": 19.581,
+   "end": 19.769,
+   "idx": 57
+  },
+  {
+   "w": "tied",
+   "sent": 5,
+   "start": 19.769,
+   "end": 19.956,
+   "idx": 58
+  },
+  {
+   "w": "India",
+   "sent": 5,
+   "start": 19.956,
+   "end": 20.331,
+   "idx": 59
+  },
+  {
+   "w": "for",
+   "sent": 5,
+   "start": 20.331,
+   "end": 20.518,
+   "idx": 60
+  },
+  {
+   "w": "the",
+   "sent": 5,
+   "start": 20.518,
+   "end": 20.706,
+   "idx": 61
+  },
+  {
+   "w": "seventh-largest",
+   "sent": 5,
+   "start": 20.706,
+   "end": 21.455,
+   "idx": 62
+  },
+  {
+   "w": "sub",
+   "sent": 5,
+   "start": 21.455,
+   "end": 21.643,
+   "idx": 63
+  },
+  {
+   "w": "fleet.",
+   "sent": 5,
+   "start": 21.643,
+   "end": 21.83,
+   "idx": 64
+  },
+  {
+   "w": "But",
+   "sent": 6,
+   "start": 21.83,
+   "end": 22.008,
+   "idx": 65
+  },
+  {
+   "w": "Pepsi",
+   "sent": 6,
+   "start": 22.008,
+   "end": 22.363,
+   "idx": 66
+  },
+  {
+   "w": "never",
+   "sent": 6,
+   "start": 22.363,
+   "end": 22.718,
+   "idx": 67
+  },
+  {
+   "w": "wanted",
+   "sent": 6,
+   "start": 22.718,
+   "end": 23.073,
+   "idx": 68
+  },
+  {
+   "w": "a",
+   "sent": 6,
+   "start": 23.073,
+   "end": 23.25,
+   "idx": 69
+  },
+  {
+   "w": "navy.",
+   "sent": 6,
+   "start": 23.25,
+   "end": 23.605,
+   "idx": 70
+  },
+  {
+   "w": "It",
+   "sent": 7,
+   "start": 23.605,
+   "end": 23.826,
+   "idx": 71
+  },
+  {
+   "w": "sold",
+   "sent": 7,
+   "start": 23.826,
+   "end": 24.047,
+   "idx": 72
+  },
+  {
+   "w": "the",
+   "sent": 7,
+   "start": 24.047,
+   "end": 24.267,
+   "idx": 73
+  },
+  {
+   "w": "ships",
+   "sent": 7,
+   "start": 24.267,
+   "end": 24.488,
+   "idx": 74
+  },
+  {
+   "w": "for",
+   "sent": 7,
+   "start": 24.488,
+   "end": 24.709,
+   "idx": 75
+  },
+  {
+   "w": "scrap.",
+   "sent": 7,
+   "start": 24.709,
+   "end": 24.93,
+   "idx": 76
+  },
+  {
+   "w": "Then",
+   "sent": 8,
+   "start": 24.93,
+   "end": 25.103,
+   "idx": 77
+  },
+  {
+   "w": "the",
+   "sent": 8,
+   "start": 25.103,
+   "end": 25.276,
+   "idx": 78
+  },
+  {
+   "w": "Soviet",
+   "sent": 8,
+   "start": 25.276,
+   "end": 25.621,
+   "idx": 79
+  },
+  {
+   "w": "Union",
+   "sent": 8,
+   "start": 25.621,
+   "end": 25.967,
+   "idx": 80
+  },
+  {
+   "w": "collapsed",
+   "sent": 8,
+   "start": 25.967,
+   "end": 26.485,
+   "idx": 81
+  },
+  {
+   "w": "in",
+   "sent": 8,
+   "start": 26.485,
+   "end": 26.658,
+   "idx": 82
+  },
+  {
+   "w": "1991,",
+   "sent": 8,
+   "start": 26.658,
+   "end": 27.695,
+   "idx": 83
+  },
+  {
+   "w": "and",
+   "sent": 8,
+   "start": 27.695,
+   "end": 27.885,
+   "idx": 84
+  },
+  {
+   "w": "took",
+   "sent": 8,
+   "start": 27.885,
+   "end": 28.074,
+   "idx": 85
+  },
+  {
+   "w": "Pepsi's",
+   "sent": 8,
+   "start": 28.074,
+   "end": 28.453,
+   "idx": 86
+  },
+  {
+   "w": "three",
+   "sent": 8,
+   "start": 28.453,
+   "end": 28.643,
+   "idx": 87
+  },
+  {
+   "w": "billion",
+   "sent": 8,
+   "start": 28.643,
+   "end": 29.022,
+   "idx": 88
+  },
+  {
+   "w": "dollar",
+   "sent": 8,
+   "start": 29.022,
+   "end": 29.401,
+   "idx": 89
+  },
+  {
+   "w": "deal",
+   "sent": 8,
+   "start": 29.401,
+   "end": 29.591,
+   "idx": 90
+  },
+  {
+   "w": "with",
+   "sent": 8,
+   "start": 29.591,
+   "end": 29.78,
+   "idx": 91
+  },
+  {
+   "w": "it.",
+   "sent": 8,
+   "start": 29.78,
+   "end": 29.97,
+   "idx": 92
+  }
+ ]
+}
