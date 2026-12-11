@@ -494,7 +494,7 @@ def shot_scrap(ctx):
             if lf < 0 or lf > 0.9:
                 s_.location = (0, 0, -50)
                 continue
-            pos, tau, _ = props.ballistic(V((rnd.Random(i).uniform(-3, 3), 5, 3)), V((math.cos(i * 1.9) * 5, math.sin(i * 2.7) * 2, 3 + (i % 5))), lf, g=16.0, floor=0.2, slide=0)
+            pos, tau, _ = props.ballistic(V((random.Random(i).uniform(-3, 3), 5, 3)), V((math.cos(i * 1.9) * 5, math.sin(i * 2.7) * 2, 3 + (i % 5))), lf, g=16.0, floor=0.2, slide=0)
             s_.location = pos
             s_.scale = (1, 1, 1)
         for i, c in enumerate(coins):
